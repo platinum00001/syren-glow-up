@@ -8,10 +8,12 @@ PAGES = {
    "A 13-question quiz that scores agency, communion and expression plus your style taste, then matches you to one of 16 Syren Glow Up archetype patterns.", "Quiz"),
  "archetypes.html": ("The Archetypes | Syren Glow Up",
    "All 5 categories and 16 feminine archetype patterns with energy keywords and style direction: colors, silhouettes and textures.", "Archetypes"),
+ "try.html": ("Upload & Glow | Syren Glow Up",
+   "Upload a photo and get a playful demo preview of your Syren Glow Up archetype matches with palette, silhouette, makeup and accessory ideas. Your photo stays on your device.", "Upload & Glow"),
  "gallery.html": ("Gallery | Syren Glow Up",
    "The Syren Glow Up look gallery: one mood board per archetype pattern. Coming soon.", "Gallery"),
 }
-NAV = [("index.html","Home"),("archetypes.html","Archetypes"),("quiz.html","Quiz"),("gallery.html","Gallery")]
+NAV = [("index.html","Home"),("archetypes.html","Archetypes"),("quiz.html","Quiz"),("try.html","Upload & Glow"),("gallery.html","Gallery")]
 
 BODY = {}
 BODY["index.html"] = """
@@ -19,12 +21,20 @@ BODY["index.html"] = """
   <div class="eyebrow">Energy &middot; Archetype &middot; Look</div>
   <h1>Find your <em>glow</em>.</h1>
   <p class="lede">Syren Glow Up maps feminine energy into 16 patterns across five categories, then matches each one to a look: colors, silhouettes and textures that feel like you.</p>
-  <a class="btn" href="quiz.html">Take the quiz</a><a class="btn ghost" href="archetypes.html">Explore archetypes</a>
+  <a class="btn" href="quiz.html">Take the quiz</a><a class="btn ghost" href="try.html">Upload &amp; Glow</a>
 </section>
 <section>
   <h2>The hierarchy</h2>
   <p class="sub">One integrated blend at the top, five categories with a representative archetype each, and sixteen granular patterns underneath.</p>
   <div class="tree" id="tree"><p class="sub">Loading&hellip;</p></div>
+</section>
+<section>
+  <div class="card cta-glow">
+    <div><div class="eyebrow">New &middot; Demo preview</div><h2>Upload &amp; Glow</h2>
+    <p>Drop in a photo and see which archetypes your colors, light and contrast point to, with palette swatches, silhouettes, makeup direction and a glow-up tip for each. Your photo never leaves your device.</p>
+    <a class="btn" href="try.html">Try Upload &amp; Glow</a></div>
+    <div class="cta-swatches" aria-hidden="true"><span style="background:#c98ba6"></span><span style="background:#5f9e8f"></span><span style="background:#d9774f"></span><span style="background:#7b7fc4"></span><span style="background:#d4af37"></span></div>
+  </div>
 </section>
 <section>
   <h2>How it works</h2>
@@ -65,7 +75,8 @@ SGU.load().then(d => {
       <div class="tag">${SGU.esc(c.name)} &middot; ${SGU.esc(c.archetype)}</div><h3>${SGU.esc(p.name || p.archetype)}</h3>
       <p>${SGU.esc(p.description)}</p>
       <div class="chips" style="justify-content:flex-start">${p.keywords.map(k => `<span class="chip" style="--c:${c.color}">${SGU.esc(k)}</span>`).join('')}</div>
-      <dl><dt>Colors</dt><dd>${SGU.esc(p.look.colors.join(', '))}</dd><dt>Silhouettes</dt><dd>${SGU.esc(p.look.silhouettes)}</dd><dt>Textures</dt><dd>${SGU.esc(p.look.textures)}</dd></dl>
+      <dl><dt>Colors</dt><dd>${SGU.esc(p.look.colors.join(', '))}</dd><dt>Silhouettes</dt><dd>${SGU.esc(p.look.silhouettes)}</dd><dt>Textures</dt><dd>${SGU.esc(p.look.textures)}</dd><dt>Makeup direction</dt><dd>${SGU.esc(p.look.makeup)}</dd><dt>Accessories</dt><dd>${SGU.esc(p.look.accessories)}</dd><dt>Glow-up tip</dt><dd>${SGU.esc(p.glowTip)}</dd></dl>
+      <div class="swatches">${p.look.palette.map(h => `<span class="sw" style="background:${h}" title="${h}"></span>`).join('')}</div>
       ${meter('Agency', p.agency)}${meter('Communion', p.communion)}${meter('Expression', p.expression)}
     </article>`;
   function render() {
@@ -101,6 +112,49 @@ BODY["quiz.html"] = """
 </section>
 <script src="quiz.js"></script>
 """
+BODY["try.html"] = """
+<section style="margin-top:1rem">
+  <div class="eyebrow" style="text-align:center">Demo preview &mdash; full AI analysis coming soon</div>
+  <h2>Upload &amp; Glow</h2>
+  <p class="sub">Add a photo and we&rsquo;ll read its light, color and contrast to suggest the archetypes your look already leans toward, then show you how to turn it up.</p>
+  <div class="privacy card" role="note">
+    <p><b>&#128274; Your photo stays on your device.</b> Everything runs in your browser. The image is never uploaded, saved or sent anywhere, and it disappears when you leave the page.</p>
+    <p>Please only use photos of yourself, or of another adult who has given you permission. No photos of minors.</p>
+  </div>
+  <div class="try-grid">
+    <div>
+      <div id="drop" class="drop" role="button" tabindex="0" aria-describedby="drop-help" aria-label="Upload a photo: press Enter to choose a file, or drag and drop an image here">
+        <div class="drop-icon" aria-hidden="true">&#10022;</div>
+        <p><b>Drag &amp; drop a photo</b><br>or press to choose one</p>
+        <p id="drop-help" class="tiny">JPG, PNG, WebP or HEIC &middot; processed only on this device</p>
+      </div>
+      <label for="file" class="sr-only">Choose a photo</label>
+      <input id="file" type="file" accept="image/*" class="sr-only" tabindex="-1">
+      <div id="stage" class="stage" hidden>
+        <div class="frame"><img id="preview" alt="Your uploaded photo (preview, stays on your device)"><div class="scan" aria-hidden="true"></div></div>
+        <button id="clear" class="btn ghost small" type="button">Remove photo</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <fieldset class="vibe-box"><legend>My vibe today <span class="tiny">(optional, tap to refine)</span></legend><div id="vibes" class="vibes"></div></fieldset>
+      <canvas id="cv" hidden></canvas>
+    </div>
+    <div id="results" hidden>
+      <div class="card cues"><div class="eyebrow">What we noticed</div><div id="cues"></div></div>
+      <p class="tiny" style="text-align:center;margin:.8rem 0">Match percentages are just for fun, not science. Demo preview &mdash; full AI analysis coming soon.</p>
+    </div>
+  </div>
+  <div id="matches" class="grid g3 matches" aria-live="polite"></div>
+  <section id="story" class="card story" hidden>
+    <div class="eyebrow">Transform &middot; Story Mode</div>
+    <h2 style="text-align:left;margin-top:.2rem">See yourself as <span id="story-name" style="color:var(--gold-2)"></span></h2>
+    <p>A newly styled image of you in your archetype look can be generated through our connected Grok tools and the <b>Image Studio</b> bot. This site doesn&rsquo;t generate images itself. Copy your style prompt, then share it together with your photo in Grok Imagine or with the Image Studio bot.</p>
+    <label for="prompt" class="tiny">Your style prompt</label>
+    <textarea id="prompt" rows="6" readonly></textarea>
+    <div><button id="copy" class="btn" type="button">Copy my style prompt</button> <span id="copied" class="tiny" role="status" aria-live="polite"></span></div>
+  </section>
+</section>
+<script src="try.js"></script>
+"""
 BODY["gallery.html"] = """
 <section style="margin-top:1rem">
   <h2>The gallery</h2>
@@ -117,7 +171,8 @@ SGU.load().then(d => {
 
 def page(fn):
     title, desc, active = PAGES[fn]
-    nav = "".join(f'<a href="{h}" class="{"active" if n==active else ""}">{n}</a>' for h,n in NAV)
+    title, desc = title.replace("&","&amp;"), desc.replace("&","&amp;")
+    nav = "".join(f'<a href="{h}" class="{"active" if n==active else ""}">{n.replace("&","&amp;")}</a>' for h,n in NAV)
     canon = URL + ("" if fn=="index.html" else fn)
     return f"""<!doctype html>
 <html lang="en"><head>
@@ -144,4 +199,6 @@ def page(fn):
 """
 for fn in PAGES:
     open(fn, "w").write(page(fn))
+open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{URL}{'' if fn=='index.html' else fn}</loc></url>\n" for fn in PAGES) + "</urlset>\n")
+open("robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n")
 print("built", list(PAGES))

@@ -1,68 +1,597 @@
 {
-  "_draft": "DRAFT v0.1 (2026-12-08) for James to edit. Original content written by Web App Builder; no existing Syren Glow Up definitions were found. Edit freely: names, descriptions, keywords, looks and the agency/communion/expression numbers (0-100).",
+  "_draft": "DRAFT v0.1 (2026-12-08) for James to edit. Original content written by Web App Builder; no existing Syren Glow Up definitions were found. Edit freely: names, descriptions, keywords, looks and the agency/communion/expression numbers (0-100). Fields look.palette (hex swatches), look.makeup, look.accessories, look.setting and glowTip were added 2026-12-08 (also drafts).",
   "universal": {
     "id": "universal-adaptive",
     "name": "Universal Adaptive",
     "archetype": "The Alchemist",
     "description": "The integrated blend. She can move through every category on purpose: tender when it helps, fierce when it matters, quiet when wisdom asks for it. Not a type so much as fluency across all five.",
-    "keywords": ["integrated", "fluid", "whole", "self-aware", "versatile"],
+    "keywords": [
+      "integrated",
+      "fluid",
+      "whole",
+      "self-aware",
+      "versatile"
+    ],
     "look": {
-      "colors": ["deep indigo", "antique gold", "ivory", "one signature accent"],
+      "colors": [
+        "deep indigo",
+        "antique gold",
+        "ivory",
+        "one signature accent"
+      ],
       "silhouettes": "Capsule pieces that restyle up or down: a sharp blazer, a soft slip skirt, a column dress",
-      "textures": "Mixed on purpose: silk with wool, gold with matte"
+      "textures": "Mixed on purpose: silk with wool, gold with matte",
+      "palette": [
+        "#1b1745",
+        "#d4af37",
+        "#faf6ec",
+        "#8a2846"
+      ],
+      "makeup": "Adaptable base: skin-like finish, defined brows, one feature emphasized by occasion (a gold lid, a berry lip or a clean glow).",
+      "accessories": "One heirloom gold piece worn daily, a structured bag that works day to night, a silk scarf.",
+      "setting": "a sunlit atelier with mirrors and gold accents"
     },
-    "agency": 55, "communion": 55, "expression": 55
+    "agency": 55,
+    "communion": 55,
+    "expression": 55,
+    "glowTip": "Build a 10-piece capsule in indigo, ivory and gold, then change only one accessory to switch between moods."
   },
   "categories": [
     {
-      "id": "relational", "name": "Relational", "archetype": "The Muse",
+      "id": "relational",
+      "name": "Relational",
+      "archetype": "The Muse",
       "color": "#c98ba6",
       "summary": "Energy that flows toward people. She inspires, connects and makes others feel seen.",
       "patterns": [
-        {"id": "nurturer", "name": "The Nurturer", "description": "Warm, steady care. People exhale around her and leave better fed in every sense.", "keywords": ["warm", "protective", "generous"], "look": {"colors": ["blush", "cream", "honey"], "silhouettes": "Soft knits, wrap dresses, easy waistlines", "textures": "Cashmere, brushed cotton, knit"}, "agency": 35, "communion": 90, "expression": 40},
-        {"id": "confidante", "name": "The Confidante", "description": "The trusted listener. She holds secrets, reads a room and says the right thing at the right time.", "keywords": ["loyal", "attuned", "discreet"], "look": {"colors": ["dove grey", "mauve", "pearl"], "silhouettes": "Tailored cardigans, midi skirts, clean lines", "textures": "Fine-gauge knit, crepe, pearl details"}, "agency": 40, "communion": 85, "expression": 30},
-        {"id": "romantic", "name": "The Romantic", "description": "Heart-forward and devoted to beauty. She turns ordinary days into small celebrations.", "keywords": ["devoted", "dreamy", "tender"], "look": {"colors": ["rose", "champagne", "soft lilac"], "silhouettes": "Flowing midi dresses, puff sleeves, ribbon ties", "textures": "Chiffon, lace trim, satin"}, "agency": 40, "communion": 80, "expression": 70},
-        {"id": "harmonizer", "name": "The Harmonizer", "description": "The peacemaker. She brings people together and keeps the group whole.", "keywords": ["diplomatic", "inclusive", "balanced"], "look": {"colors": ["sage", "oat", "soft gold"], "silhouettes": "Relaxed trousers, layered tunics, balanced proportions", "textures": "Linen, jersey, light wool"}, "agency": 50, "communion": 85, "expression": 50}
+        {
+          "id": "nurturer",
+          "name": "The Nurturer",
+          "description": "Warm, steady care. People exhale around her and leave better fed in every sense.",
+          "keywords": [
+            "warm",
+            "protective",
+            "generous"
+          ],
+          "look": {
+            "colors": [
+              "blush",
+              "cream",
+              "honey"
+            ],
+            "silhouettes": "Soft knits, wrap dresses, easy waistlines",
+            "textures": "Cashmere, brushed cotton, knit",
+            "palette": [
+              "#e8b4b8",
+              "#f5ead7",
+              "#d9a35f",
+              "#b8857a"
+            ],
+            "makeup": "Soft, healthy glow: cream blush, tinted balm, brushed-up brows, warm peach tones.",
+            "accessories": "Delicate gold hoops, a cozy wrap scarf, a woven tote.",
+            "setting": "a warm kitchen with morning light and fresh bread"
+          },
+          "agency": 35,
+          "communion": 90,
+          "expression": 40,
+          "glowTip": "Lean into texture over pattern: one plush knit makes a simple outfit feel like a hug."
+        },
+        {
+          "id": "confidante",
+          "name": "The Confidante",
+          "description": "The trusted listener. She holds secrets, reads a room and says the right thing at the right time.",
+          "keywords": [
+            "loyal",
+            "attuned",
+            "discreet"
+          ],
+          "look": {
+            "colors": [
+              "dove grey",
+              "mauve",
+              "pearl"
+            ],
+            "silhouettes": "Tailored cardigans, midi skirts, clean lines",
+            "textures": "Fine-gauge knit, crepe, pearl details",
+            "palette": [
+              "#b9b6b3",
+              "#a77c93",
+              "#ede7df",
+              "#6e6a75"
+            ],
+            "makeup": "Polished and quiet: neutral matte lid, soft definition on the lashes, rosy-mauve lip.",
+            "accessories": "Pearl studs, a slim watch, a classic leather crossbody.",
+            "setting": "a quiet library café with soft lamps"
+          },
+          "agency": 40,
+          "communion": 85,
+          "expression": 30,
+          "glowTip": "Pick one signature neutral and wear it head to toe; tonal dressing reads calm and trustworthy."
+        },
+        {
+          "id": "romantic",
+          "name": "The Romantic",
+          "description": "Heart-forward and devoted to beauty. She turns ordinary days into small celebrations.",
+          "keywords": [
+            "devoted",
+            "dreamy",
+            "tender"
+          ],
+          "look": {
+            "colors": [
+              "rose",
+              "champagne",
+              "soft lilac"
+            ],
+            "silhouettes": "Flowing midi dresses, puff sleeves, ribbon ties",
+            "textures": "Chiffon, lace trim, satin",
+            "palette": [
+              "#e3a1a8",
+              "#f1dfc3",
+              "#c8a2c8",
+              "#fff5f2"
+            ],
+            "makeup": "Romantic flush: shimmery champagne lid, pink cheek, glossy rose lip.",
+            "accessories": "Ribbon hair bows, a cameo or locket, ballet flats.",
+            "setting": "a rose garden at golden hour"
+          },
+          "agency": 40,
+          "communion": 80,
+          "expression": 70,
+          "glowTip": "Add one romantic detail at a time (a puff sleeve or a bow) so the look feels intentional, not costume."
+        },
+        {
+          "id": "harmonizer",
+          "name": "The Harmonizer",
+          "description": "The peacemaker. She brings people together and keeps the group whole.",
+          "keywords": [
+            "diplomatic",
+            "inclusive",
+            "balanced"
+          ],
+          "look": {
+            "colors": [
+              "sage",
+              "oat",
+              "soft gold"
+            ],
+            "silhouettes": "Relaxed trousers, layered tunics, balanced proportions",
+            "textures": "Linen, jersey, light wool",
+            "palette": [
+              "#a3b18a",
+              "#e6dcc8",
+              "#c9a961",
+              "#7d8b74"
+            ],
+            "makeup": "Balanced and fresh: bronzed cheekbones, soft brown liner, sheer nude lip.",
+            "accessories": "Stacked thin bangles, a canvas tote, simple leather sandals.",
+            "setting": "a sunny community garden"
+          },
+          "agency": 50,
+          "communion": 85,
+          "expression": 50,
+          "glowTip": "Balance proportions: pair a relaxed top with a tailored bottom (or the reverse) for effortless polish."
+        }
       ]
     },
     {
-      "id": "autonomous", "name": "Autonomous", "archetype": "The Wild One",
+      "id": "autonomous",
+      "name": "Autonomous",
+      "archetype": "The Wild One",
       "color": "#5f9e8f",
       "summary": "Energy that protects freedom. She trusts her own compass and goes where it points.",
       "patterns": [
-        {"id": "wanderer", "name": "The Wanderer", "description": "Restless in the best way. New places, new people, new versions of herself.", "keywords": ["curious", "adventurous", "untethered"], "look": {"colors": ["terracotta", "olive", "sand"], "silhouettes": "Utility jackets, wide-leg pants, boots", "textures": "Canvas, suede, washed denim"}, "agency": 75, "communion": 35, "expression": 55},
-        {"id": "free-spirit", "name": "The Free Spirit", "description": "Unbothered by rules that don't make sense. Playful, spontaneous and fully herself.", "keywords": ["playful", "spontaneous", "unconventional"], "look": {"colors": ["sunflower", "turquoise", "denim blue"], "silhouettes": "Mix-and-match layers, maxi skirts, oversized shirts", "textures": "Crochet, gauze, patchwork"}, "agency": 65, "communion": 45, "expression": 75},
-        {"id": "maverick", "name": "The Maverick", "description": "Self-made and self-directed. She builds her own lane instead of waiting for permission.", "keywords": ["independent", "bold", "resourceful"], "look": {"colors": ["black", "steel", "oxblood"], "silhouettes": "Leather jacket, straight jeans, sharp ankle boots", "textures": "Leather, raw denim, hardware"}, "agency": 85, "communion": 25, "expression": 60}
+        {
+          "id": "wanderer",
+          "name": "The Wanderer",
+          "description": "Restless in the best way. New places, new people, new versions of herself.",
+          "keywords": [
+            "curious",
+            "adventurous",
+            "untethered"
+          ],
+          "look": {
+            "colors": [
+              "terracotta",
+              "olive",
+              "sand"
+            ],
+            "silhouettes": "Utility jackets, wide-leg pants, boots",
+            "textures": "Canvas, suede, washed denim",
+            "palette": [
+              "#c2643c",
+              "#6b7340",
+              "#d8c3a5",
+              "#3b2f2f"
+            ],
+            "makeup": "Sun-kissed: bronzer, cream highlighter, tinted brow gel, terracotta lip stain.",
+            "accessories": "A canvas backpack, layered cord necklaces, sturdy boots, a wide-brim hat.",
+            "setting": "a desert road at sunrise"
+          },
+          "agency": 75,
+          "communion": 35,
+          "expression": 55,
+          "glowTip": "Choose pieces with pockets and movement; your best look is the one you can travel in."
+        },
+        {
+          "id": "free-spirit",
+          "name": "The Free Spirit",
+          "description": "Unbothered by rules that don't make sense. Playful, spontaneous and fully herself.",
+          "keywords": [
+            "playful",
+            "spontaneous",
+            "unconventional"
+          ],
+          "look": {
+            "colors": [
+              "sunflower",
+              "turquoise",
+              "denim blue"
+            ],
+            "silhouettes": "Mix-and-match layers, maxi skirts, oversized shirts",
+            "textures": "Crochet, gauze, patchwork",
+            "palette": [
+              "#f2c14e",
+              "#2ab7a9",
+              "#5b84b1",
+              "#f6efe6"
+            ],
+            "makeup": "Playful color: a pop of colored liner, freckled glow, sheer berry lip.",
+            "accessories": "Mismatched earrings, beaded bracelets, a patterned headscarf.",
+            "setting": "a seaside boardwalk with colorful murals"
+          },
+          "agency": 65,
+          "communion": 45,
+          "expression": 75,
+          "glowTip": "Mix one unexpected color with your neutrals each day to keep your look as spontaneous as you are."
+        },
+        {
+          "id": "maverick",
+          "name": "The Maverick",
+          "description": "Self-made and self-directed. She builds her own lane instead of waiting for permission.",
+          "keywords": [
+            "independent",
+            "bold",
+            "resourceful"
+          ],
+          "look": {
+            "colors": [
+              "black",
+              "steel",
+              "oxblood"
+            ],
+            "silhouettes": "Leather jacket, straight jeans, sharp ankle boots",
+            "textures": "Leather, raw denim, hardware",
+            "palette": [
+              "#111111",
+              "#6c757d",
+              "#5c1a1b",
+              "#e5e5e5"
+            ],
+            "makeup": "Defined and edgy: smudged charcoal liner, matte skin, oxblood lip.",
+            "accessories": "Chunky silver rings, a studded belt, aviator sunglasses.",
+            "setting": "a city rooftop at dusk"
+          },
+          "agency": 85,
+          "communion": 25,
+          "expression": 60,
+          "glowTip": "Invest in one perfect leather jacket; it turns anything you wear into your uniform."
+        }
       ]
     },
     {
-      "id": "expressive", "name": "Expressive", "archetype": "The Siren",
+      "id": "expressive",
+      "name": "Expressive",
+      "archetype": "The Siren",
       "color": "#d9774f",
       "summary": "Energy that radiates outward. Her voice, presence and creativity pull people in.",
       "patterns": [
-        {"id": "artist", "name": "The Artist", "description": "She makes things: color, sound, style, rooms. Her taste is her signature.", "keywords": ["creative", "original", "sensory"], "look": {"colors": ["cobalt", "paint-splash brights", "off-white"], "silhouettes": "Artful asymmetry, statement sleeves, smock dresses", "textures": "Raw silk, hand-dyed fabric, ceramic jewelry"}, "agency": 60, "communion": 50, "expression": 85},
-        {"id": "performer", "name": "The Performer", "description": "Magnetic on any stage. She lights up a room and makes the moment memorable.", "keywords": ["charismatic", "vivid", "confident"], "look": {"colors": ["scarlet", "gold", "jet"], "silhouettes": "Defined waist, bold shoulders, one dramatic piece", "textures": "Sequin accent, velvet, metallic"}, "agency": 70, "communion": 60, "expression": 95},
-        {"id": "storyteller", "name": "The Storyteller", "description": "Words are her magic. She explains, persuades and makes people feel something.", "keywords": ["articulate", "witty", "persuasive"], "look": {"colors": ["plum", "mustard", "ink blue"], "silhouettes": "Vintage-inspired blouses, high-waist trousers, scarves", "textures": "Corduroy, printed silk, tweed"}, "agency": 60, "communion": 65, "expression": 80}
+        {
+          "id": "artist",
+          "name": "The Artist",
+          "description": "She makes things: color, sound, style, rooms. Her taste is her signature.",
+          "keywords": [
+            "creative",
+            "original",
+            "sensory"
+          ],
+          "look": {
+            "colors": [
+              "cobalt",
+              "paint-splash brights",
+              "off-white"
+            ],
+            "silhouettes": "Artful asymmetry, statement sleeves, smock dresses",
+            "textures": "Raw silk, hand-dyed fabric, ceramic jewelry",
+            "palette": [
+              "#1f4fa3",
+              "#f25f5c",
+              "#ffe066",
+              "#f7f3ea"
+            ],
+            "makeup": "Creative accent: a graphic liner shape or colored mascara, everything else minimal.",
+            "accessories": "Handmade ceramic earrings, a sculptural ring, a paint-splashed tote.",
+            "setting": "a light-filled art studio"
+          },
+          "agency": 60,
+          "communion": 50,
+          "expression": 85,
+          "glowTip": "Let one piece be the art: an unusual cut or handmade accessory, with calm pieces around it."
+        },
+        {
+          "id": "performer",
+          "name": "The Performer",
+          "description": "Magnetic on any stage. She lights up a room and makes the moment memorable.",
+          "keywords": [
+            "charismatic",
+            "vivid",
+            "confident"
+          ],
+          "look": {
+            "colors": [
+              "scarlet",
+              "gold",
+              "jet"
+            ],
+            "silhouettes": "Defined waist, bold shoulders, one dramatic piece",
+            "textures": "Sequin accent, velvet, metallic",
+            "palette": [
+              "#c1121f",
+              "#d4af37",
+              "#0b0b0b",
+              "#f8e9d2"
+            ],
+            "makeup": "Stage-ready glow: defined lashes, luminous highlight, classic red lip.",
+            "accessories": "Statement earrings, a metallic clutch, a sleek heel or boot.",
+            "setting": "a theater stage with warm spotlights"
+          },
+          "agency": 70,
+          "communion": 60,
+          "expression": 95,
+          "glowTip": "Choose one dramatic focal point (shoulders, waist or color) and keep the rest clean."
+        },
+        {
+          "id": "storyteller",
+          "name": "The Storyteller",
+          "description": "Words are her magic. She explains, persuades and makes people feel something.",
+          "keywords": [
+            "articulate",
+            "witty",
+            "persuasive"
+          ],
+          "look": {
+            "colors": [
+              "plum",
+              "mustard",
+              "ink blue"
+            ],
+            "silhouettes": "Vintage-inspired blouses, high-waist trousers, scarves",
+            "textures": "Corduroy, printed silk, tweed",
+            "palette": [
+              "#5e2b5f",
+              "#d4a017",
+              "#1f3a5f",
+              "#efe6d8"
+            ],
+            "makeup": "Expressive eyes: warm plum shadow, soft wing, satin nude lip.",
+            "accessories": "A silk neck scarf, vintage brooch, a notebook-sized leather bag.",
+            "setting": "a cozy bookshop with string lights"
+          },
+          "agency": 60,
+          "communion": 65,
+          "expression": 80,
+          "glowTip": "Wear something with a story (vintage, inherited or handmade) and be ready to tell it."
+        }
       ]
     },
     {
-      "id": "inner-wisdom", "name": "Inner Wisdom", "archetype": "The Sage",
+      "id": "inner-wisdom",
+      "name": "Inner Wisdom",
+      "archetype": "The Sage",
       "color": "#7b7fc4",
       "summary": "Energy that turns inward. She knows things, senses things and grows quieter as she grows stronger.",
       "patterns": [
-        {"id": "mystic", "name": "The Mystic", "description": "Intuitive and spiritual. She notices meaning other people miss.", "keywords": ["intuitive", "spiritual", "serene"], "look": {"colors": ["midnight", "silver", "smoke"], "silhouettes": "Long lines, draped layers, hooded or caped pieces", "textures": "Velvet, gauze, moonstone"}, "agency": 45, "communion": 50, "expression": 20},
-        {"id": "healer", "name": "The Healer", "description": "Restorative presence. She helps others mend through calm, care and know-how.", "keywords": ["restorative", "patient", "grounded"], "look": {"colors": ["eucalyptus", "stone", "white"], "silhouettes": "Easy columns, relaxed sets, flat sandals", "textures": "Organic cotton, linen, bamboo"}, "agency": 40, "communion": 70, "expression": 25},
-        {"id": "scholar", "name": "The Scholar", "description": "Mind first. She studies, questions and quietly becomes the expert.", "keywords": ["thoughtful", "precise", "curious"], "look": {"colors": ["navy", "camel", "burgundy"], "silhouettes": "Tailored blazers, turtlenecks, pleated trousers", "textures": "Wool, tweed, leather-bound accents"}, "agency": 65, "communion": 35, "expression": 25}
+        {
+          "id": "mystic",
+          "name": "The Mystic",
+          "description": "Intuitive and spiritual. She notices meaning other people miss.",
+          "keywords": [
+            "intuitive",
+            "spiritual",
+            "serene"
+          ],
+          "look": {
+            "colors": [
+              "midnight",
+              "silver",
+              "smoke"
+            ],
+            "silhouettes": "Long lines, draped layers, hooded or caped pieces",
+            "textures": "Velvet, gauze, moonstone",
+            "palette": [
+              "#191970",
+              "#c0c0c0",
+              "#6d6875",
+              "#e0e1dd"
+            ],
+            "makeup": "Ethereal: silver-flecked lid, dewy skin, cool mauve lip.",
+            "accessories": "Moonstone pendant, layered fine chains, a velvet hair ribbon.",
+            "setting": "a misty forest clearing at twilight"
+          },
+          "agency": 45,
+          "communion": 50,
+          "expression": 20,
+          "glowTip": "Use flowing layers and one luminous stone to make your calm presence visible."
+        },
+        {
+          "id": "healer",
+          "name": "The Healer",
+          "description": "Restorative presence. She helps others mend through calm, care and know-how.",
+          "keywords": [
+            "restorative",
+            "patient",
+            "grounded"
+          ],
+          "look": {
+            "colors": [
+              "eucalyptus",
+              "stone",
+              "white"
+            ],
+            "silhouettes": "Easy columns, relaxed sets, flat sandals",
+            "textures": "Organic cotton, linen, bamboo",
+            "palette": [
+              "#7fa99b",
+              "#d6d2c4",
+              "#ffffff",
+              "#a68a64"
+            ],
+            "makeup": "Clean and calm: skin-care-first glow, groomed brows, sheer balm.",
+            "accessories": "A wooden bead bracelet, minimal gold studs, a linen tote.",
+            "setting": "a bright greenhouse full of plants"
+          },
+          "agency": 40,
+          "communion": 70,
+          "expression": 25,
+          "glowTip": "Prioritize natural fabrics and soft structure; looking comfortable is part of the message."
+        },
+        {
+          "id": "scholar",
+          "name": "The Scholar",
+          "description": "Mind first. She studies, questions and quietly becomes the expert.",
+          "keywords": [
+            "thoughtful",
+            "precise",
+            "curious"
+          ],
+          "look": {
+            "colors": [
+              "navy",
+              "camel",
+              "burgundy"
+            ],
+            "silhouettes": "Tailored blazers, turtlenecks, pleated trousers",
+            "textures": "Wool, tweed, leather-bound accents",
+            "palette": [
+              "#1d2a44",
+              "#c19a6b",
+              "#7b1e3a",
+              "#f4efe6"
+            ],
+            "makeup": "Precise and polished: tight-lined lashes, neat brows, soft burgundy lip.",
+            "accessories": "Tortoiseshell glasses, a classic watch, a structured satchel.",
+            "setting": "an old university library with tall windows"
+          },
+          "agency": 65,
+          "communion": 35,
+          "expression": 25,
+          "glowTip": "A tailored blazer over a fine turtleneck instantly reads expert; keep a great one in rotation."
+        }
       ]
     },
     {
-      "id": "leadership", "name": "Leadership", "archetype": "The Queen",
+      "id": "leadership",
+      "name": "Leadership",
+      "archetype": "The Queen",
       "color": "#d4af37",
       "summary": "Energy that takes responsibility. She sets direction, protects her people and holds the standard.",
       "patterns": [
-        {"id": "visionary", "name": "The Visionary", "description": "She sees what could be and gets others excited to build it.", "keywords": ["inspired", "ambitious", "forward"], "look": {"colors": ["royal blue", "white", "gold"], "silhouettes": "Clean modern tailoring, sculpted shapes", "textures": "Structured crepe, satin, polished metal"}, "agency": 90, "communion": 55, "expression": 70},
-        {"id": "guardian", "name": "The Guardian", "description": "Protective authority. She looks after the people and places in her care.", "keywords": ["steady", "protective", "dependable"], "look": {"colors": ["forest", "charcoal", "brass"], "silhouettes": "Long coats, belted trench, structured boots", "textures": "Heavy wool, leather, brass hardware"}, "agency": 80, "communion": 70, "expression": 40},
-        {"id": "strategist", "name": "The Strategist", "description": "Calm, sharp and ten moves ahead. She wins with clarity, not noise.", "keywords": ["decisive", "composed", "clear-sighted"], "look": {"colors": ["onyx", "ivory", "deep indigo"], "silhouettes": "Monochrome suiting, sleek sheath, minimal jewelry", "textures": "Gabardine, silk shirting, matte finish"}, "agency": 90, "communion": 35, "expression": 35}
+        {
+          "id": "visionary",
+          "name": "The Visionary",
+          "description": "She sees what could be and gets others excited to build it.",
+          "keywords": [
+            "inspired",
+            "ambitious",
+            "forward"
+          ],
+          "look": {
+            "colors": [
+              "royal blue",
+              "white",
+              "gold"
+            ],
+            "silhouettes": "Clean modern tailoring, sculpted shapes",
+            "textures": "Structured crepe, satin, polished metal",
+            "palette": [
+              "#2541b2",
+              "#ffffff",
+              "#d4af37",
+              "#9aa5b1"
+            ],
+            "makeup": "Fresh and luminous: clean glowing skin, gold inner-corner highlight, satin pink-nude lip.",
+            "accessories": "A sculptural gold cuff, a minimalist tote, modern pointed flats.",
+            "setting": "a modern glass office overlooking the city"
+          },
+          "agency": 90,
+          "communion": 55,
+          "expression": 70,
+          "glowTip": "Pick forward-looking shapes (clean architecture, crisp white) to match your future-focused energy."
+        },
+        {
+          "id": "guardian",
+          "name": "The Guardian",
+          "description": "Protective authority. She looks after the people and places in her care.",
+          "keywords": [
+            "steady",
+            "protective",
+            "dependable"
+          ],
+          "look": {
+            "colors": [
+              "forest",
+              "charcoal",
+              "brass"
+            ],
+            "silhouettes": "Long coats, belted trench, structured boots",
+            "textures": "Heavy wool, leather, brass hardware",
+            "palette": [
+              "#2f4f3a",
+              "#36454f",
+              "#b5a642",
+              "#e8e2d0"
+            ],
+            "makeup": "Strong and natural: defined brows, warm bronze lid, earthy rose lip.",
+            "accessories": "Brass-buckled belt, a signet ring, sturdy polished boots.",
+            "setting": "a stone manor courtyard in autumn"
+          },
+          "agency": 80,
+          "communion": 70,
+          "expression": 40,
+          "glowTip": "A belted coat in a deep, rich color gives instant authority and warmth."
+        },
+        {
+          "id": "strategist",
+          "name": "The Strategist",
+          "description": "Calm, sharp and ten moves ahead. She wins with clarity, not noise.",
+          "keywords": [
+            "decisive",
+            "composed",
+            "clear-sighted"
+          ],
+          "look": {
+            "colors": [
+              "onyx",
+              "ivory",
+              "deep indigo"
+            ],
+            "silhouettes": "Monochrome suiting, sleek sheath, minimal jewelry",
+            "textures": "Gabardine, silk shirting, matte finish",
+            "palette": [
+              "#0f0f0f",
+              "#fffff0",
+              "#2a2466",
+              "#8d8d8d"
+            ],
+            "makeup": "Sleek minimal: matte skin, sharp brows, neutral lid, crisp nude or deep berry lip.",
+            "accessories": "A slim gold chain, a sleek watch, a structured top-handle bag.",
+            "setting": "a minimalist boardroom with indigo walls"
+          },
+          "agency": 90,
+          "communion": 35,
+          "expression": 35,
+          "glowTip": "Monochrome outfits plus one precise accessory: fewer decisions, maximum impact."
+        }
       ]
     }
   ],
@@ -71,33 +600,162 @@
     "universalBand": 12,
     "styleBonus": 10,
     "questions": [
-      {"id": "q1", "text": "I like to be the one who makes the decision.", "axis": "agency"},
-      {"id": "q2", "text": "When I want something, I go after it without waiting for permission.", "axis": "agency"},
-      {"id": "q3", "text": "I'd rather follow a good plan than make one.", "axis": "agency", "reverse": true},
-      {"id": "q4", "text": "Being independent matters more to me than fitting in.", "axis": "agency"},
-      {"id": "q5", "text": "I feel most like myself when I'm taking care of someone.", "axis": "communion"},
-      {"id": "q6", "text": "I notice how other people are feeling before they say anything.", "axis": "communion"},
-      {"id": "q7", "text": "I recharge best with the people I love around me.", "axis": "communion"},
-      {"id": "q8", "text": "I'm happy to keep my own company for long stretches.", "axis": "communion", "reverse": true},
-      {"id": "q9", "text": "I enjoy being seen: performing, presenting or turning heads.", "axis": "expression"},
-      {"id": "q10", "text": "I process life by making something: art, music, outfits, words.", "axis": "expression"},
-      {"id": "q11", "text": "I'm more of a quiet observer than a center of attention.", "axis": "expression", "reverse": true}
+      {
+        "id": "q1",
+        "text": "I like to be the one who makes the decision.",
+        "axis": "agency"
+      },
+      {
+        "id": "q2",
+        "text": "When I want something, I go after it without waiting for permission.",
+        "axis": "agency"
+      },
+      {
+        "id": "q3",
+        "text": "I'd rather follow a good plan than make one.",
+        "axis": "agency",
+        "reverse": true
+      },
+      {
+        "id": "q4",
+        "text": "Being independent matters more to me than fitting in.",
+        "axis": "agency"
+      },
+      {
+        "id": "q5",
+        "text": "I feel most like myself when I'm taking care of someone.",
+        "axis": "communion"
+      },
+      {
+        "id": "q6",
+        "text": "I notice how other people are feeling before they say anything.",
+        "axis": "communion"
+      },
+      {
+        "id": "q7",
+        "text": "I recharge best with the people I love around me.",
+        "axis": "communion"
+      },
+      {
+        "id": "q8",
+        "text": "I'm happy to keep my own company for long stretches.",
+        "axis": "communion",
+        "reverse": true
+      },
+      {
+        "id": "q9",
+        "text": "I enjoy being seen: performing, presenting or turning heads.",
+        "axis": "expression"
+      },
+      {
+        "id": "q10",
+        "text": "I process life by making something: art, music, outfits, words.",
+        "axis": "expression"
+      },
+      {
+        "id": "q11",
+        "text": "I'm more of a quiet observer than a center of attention.",
+        "axis": "expression",
+        "reverse": true
+      }
     ],
     "styleQuestions": [
-      {"id": "s1", "text": "Pick the palette you reach for most.", "options": [
-        {"label": "Blush, cream and honey", "category": "relational"},
-        {"label": "Terracotta, olive and denim", "category": "autonomous"},
-        {"label": "Scarlet, cobalt and gold", "category": "expressive"},
-        {"label": "Midnight, silver and sage", "category": "inner-wisdom"},
-        {"label": "Indigo, ivory and onyx", "category": "leadership"}
-      ]},
-      {"id": "s2", "text": "Pick the outfit that feels most like you.", "options": [
-        {"label": "A soft wrap dress and a cozy knit", "category": "relational"},
-        {"label": "Utility jacket, boots and wide-leg pants", "category": "autonomous"},
-        {"label": "One dramatic statement piece", "category": "expressive"},
-        {"label": "Long draped layers and calm neutrals", "category": "inner-wisdom"},
-        {"label": "A sharp monochrome suit", "category": "leadership"}
-      ]}
+      {
+        "id": "s1",
+        "text": "Pick the palette you reach for most.",
+        "options": [
+          {
+            "label": "Blush, cream and honey",
+            "category": "relational"
+          },
+          {
+            "label": "Terracotta, olive and denim",
+            "category": "autonomous"
+          },
+          {
+            "label": "Scarlet, cobalt and gold",
+            "category": "expressive"
+          },
+          {
+            "label": "Midnight, silver and sage",
+            "category": "inner-wisdom"
+          },
+          {
+            "label": "Indigo, ivory and onyx",
+            "category": "leadership"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Pick the outfit that feels most like you.",
+        "options": [
+          {
+            "label": "A soft wrap dress and a cozy knit",
+            "category": "relational"
+          },
+          {
+            "label": "Utility jacket, boots and wide-leg pants",
+            "category": "autonomous"
+          },
+          {
+            "label": "One dramatic statement piece",
+            "category": "expressive"
+          },
+          {
+            "label": "Long draped layers and calm neutrals",
+            "category": "inner-wisdom"
+          },
+          {
+            "label": "A sharp monochrome suit",
+            "category": "leadership"
+          }
+        ]
+      }
+    ]
+  },
+  "vibes": {
+    "_note": "'My vibe today' chips on try.html. Each adds a bonus to listed categories (DRAFT).",
+    "bonus": 12,
+    "chips": [
+      {
+        "id": "soft",
+        "label": "Soft",
+        "categories": [
+          "relational",
+          "inner-wisdom"
+        ]
+      },
+      {
+        "id": "bold",
+        "label": "Bold",
+        "categories": [
+          "expressive",
+          "leadership"
+        ]
+      },
+      {
+        "id": "earthy",
+        "label": "Earthy",
+        "categories": [
+          "autonomous",
+          "relational"
+        ]
+      },
+      {
+        "id": "mystical",
+        "label": "Mystical",
+        "categories": [
+          "inner-wisdom"
+        ]
+      },
+      {
+        "id": "polished",
+        "label": "Polished",
+        "categories": [
+          "leadership"
+        ]
+      }
     ]
   }
 }
