@@ -34,6 +34,8 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
         await run(b, {"width":1366,"height":900}, "screenshot-try.png")
+        await b.close()  # fresh browser per viewport (clipboard read can leave the next page unfocused)
+        b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
         await run(b, {"width":390,"height":844}, "screenshot-try-mobile.png", 2)
         pg = await b.new_page(viewport={"width":1366,"height":900}); errs=[]
         pg.on("pageerror", lambda e: errs.append(str(e)))

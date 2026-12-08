@@ -127,6 +127,7 @@
   function handle(file) {
     if (!file) return;
     if (!/^image\//.test(file.type)) { setStatus('That file is not an image. Please choose a JPG, PNG, WebP or HEIC photo.'); return; }
+    if (!data) { setStatus('Loading…'); ready.then(() => handle(file)); return; }
     if (url) URL.revokeObjectURL(url);
     url = URL.createObjectURL(file);
     const img = $('preview');
@@ -148,15 +149,17 @@
     img.src = url;
   }
 
-  SGU.load().then(d => {
-    data = d;
-    const dz = $('drop'), input = $('file');
+  // Drop-zone handlers are attached right away (not after archetypes.json loads) so the
+  // keyboard/click/drag works immediately; analysis waits for the data if needed.
+  const ready = SGU.load().then(d => { data = d; return d; });
+  const dz = $('drop'), input = $('file');
     dz.addEventListener('click', () => input.click());
     dz.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); input.click(); } });
     input.addEventListener('change', () => handle(input.files[0]));
     ['dragenter', 'dragover'].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.add('over'); }));
     ['dragleave', 'drop'].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.remove('over'); }));
     dz.addEventListener('drop', e => handle(e.dataTransfer.files[0]));
+  ready.then(d => {
     $('clear').onclick = () => {
       if (url) URL.revokeObjectURL(url); url = null; features = null; input.value = '';
       $('preview').removeAttribute('src'); $('stage').hidden = true; $('results').hidden = true; $('story').hidden = true;
