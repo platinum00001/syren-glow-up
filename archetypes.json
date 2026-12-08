@@ -1,0 +1,103 @@
+{
+  "_draft": "DRAFT v0.1 (2026-12-08) for James to edit. Original content written by Web App Builder; no existing Syren Glow Up definitions were found. Edit freely: names, descriptions, keywords, looks and the agency/communion/expression numbers (0-100).",
+  "universal": {
+    "id": "universal-adaptive",
+    "name": "Universal Adaptive",
+    "archetype": "The Alchemist",
+    "description": "The integrated blend. She can move through every category on purpose: tender when it helps, fierce when it matters, quiet when wisdom asks for it. Not a type so much as fluency across all five.",
+    "keywords": ["integrated", "fluid", "whole", "self-aware", "versatile"],
+    "look": {
+      "colors": ["deep indigo", "antique gold", "ivory", "one signature accent"],
+      "silhouettes": "Capsule pieces that restyle up or down: a sharp blazer, a soft slip skirt, a column dress",
+      "textures": "Mixed on purpose: silk with wool, gold with matte"
+    },
+    "agency": 55, "communion": 55, "expression": 55
+  },
+  "categories": [
+    {
+      "id": "relational", "name": "Relational", "archetype": "The Muse",
+      "color": "#c98ba6",
+      "summary": "Energy that flows toward people. She inspires, connects and makes others feel seen.",
+      "patterns": [
+        {"id": "nurturer", "name": "The Nurturer", "description": "Warm, steady care. People exhale around her and leave better fed in every sense.", "keywords": ["warm", "protective", "generous"], "look": {"colors": ["blush", "cream", "honey"], "silhouettes": "Soft knits, wrap dresses, easy waistlines", "textures": "Cashmere, brushed cotton, knit"}, "agency": 35, "communion": 90, "expression": 40},
+        {"id": "confidante", "name": "The Confidante", "description": "The trusted listener. She holds secrets, reads a room and says the right thing at the right time.", "keywords": ["loyal", "attuned", "discreet"], "look": {"colors": ["dove grey", "mauve", "pearl"], "silhouettes": "Tailored cardigans, midi skirts, clean lines", "textures": "Fine-gauge knit, crepe, pearl details"}, "agency": 40, "communion": 85, "expression": 30},
+        {"id": "romantic", "name": "The Romantic", "description": "Heart-forward and devoted to beauty. She turns ordinary days into small celebrations.", "keywords": ["devoted", "dreamy", "tender"], "look": {"colors": ["rose", "champagne", "soft lilac"], "silhouettes": "Flowing midi dresses, puff sleeves, ribbon ties", "textures": "Chiffon, lace trim, satin"}, "agency": 40, "communion": 80, "expression": 70},
+        {"id": "harmonizer", "name": "The Harmonizer", "description": "The peacemaker. She brings people together and keeps the group whole.", "keywords": ["diplomatic", "inclusive", "balanced"], "look": {"colors": ["sage", "oat", "soft gold"], "silhouettes": "Relaxed trousers, layered tunics, balanced proportions", "textures": "Linen, jersey, light wool"}, "agency": 50, "communion": 85, "expression": 50}
+      ]
+    },
+    {
+      "id": "autonomous", "name": "Autonomous", "archetype": "The Wild One",
+      "color": "#5f9e8f",
+      "summary": "Energy that protects freedom. She trusts her own compass and goes where it points.",
+      "patterns": [
+        {"id": "wanderer", "name": "The Wanderer", "description": "Restless in the best way. New places, new people, new versions of herself.", "keywords": ["curious", "adventurous", "untethered"], "look": {"colors": ["terracotta", "olive", "sand"], "silhouettes": "Utility jackets, wide-leg pants, boots", "textures": "Canvas, suede, washed denim"}, "agency": 75, "communion": 35, "expression": 55},
+        {"id": "free-spirit", "name": "The Free Spirit", "description": "Unbothered by rules that don't make sense. Playful, spontaneous and fully herself.", "keywords": ["playful", "spontaneous", "unconventional"], "look": {"colors": ["sunflower", "turquoise", "denim blue"], "silhouettes": "Mix-and-match layers, maxi skirts, oversized shirts", "textures": "Crochet, gauze, patchwork"}, "agency": 65, "communion": 45, "expression": 75},
+        {"id": "maverick", "name": "The Maverick", "description": "Self-made and self-directed. She builds her own lane instead of waiting for permission.", "keywords": ["independent", "bold", "resourceful"], "look": {"colors": ["black", "steel", "oxblood"], "silhouettes": "Leather jacket, straight jeans, sharp ankle boots", "textures": "Leather, raw denim, hardware"}, "agency": 85, "communion": 25, "expression": 60}
+      ]
+    },
+    {
+      "id": "expressive", "name": "Expressive", "archetype": "The Siren",
+      "color": "#d9774f",
+      "summary": "Energy that radiates outward. Her voice, presence and creativity pull people in.",
+      "patterns": [
+        {"id": "artist", "name": "The Artist", "description": "She makes things: color, sound, style, rooms. Her taste is her signature.", "keywords": ["creative", "original", "sensory"], "look": {"colors": ["cobalt", "paint-splash brights", "off-white"], "silhouettes": "Artful asymmetry, statement sleeves, smock dresses", "textures": "Raw silk, hand-dyed fabric, ceramic jewelry"}, "agency": 60, "communion": 50, "expression": 85},
+        {"id": "performer", "name": "The Performer", "description": "Magnetic on any stage. She lights up a room and makes the moment memorable.", "keywords": ["charismatic", "vivid", "confident"], "look": {"colors": ["scarlet", "gold", "jet"], "silhouettes": "Defined waist, bold shoulders, one dramatic piece", "textures": "Sequin accent, velvet, metallic"}, "agency": 70, "communion": 60, "expression": 95},
+        {"id": "storyteller", "name": "The Storyteller", "description": "Words are her magic. She explains, persuades and makes people feel something.", "keywords": ["articulate", "witty", "persuasive"], "look": {"colors": ["plum", "mustard", "ink blue"], "silhouettes": "Vintage-inspired blouses, high-waist trousers, scarves", "textures": "Corduroy, printed silk, tweed"}, "agency": 60, "communion": 65, "expression": 80}
+      ]
+    },
+    {
+      "id": "inner-wisdom", "name": "Inner Wisdom", "archetype": "The Sage",
+      "color": "#7b7fc4",
+      "summary": "Energy that turns inward. She knows things, senses things and grows quieter as she grows stronger.",
+      "patterns": [
+        {"id": "mystic", "name": "The Mystic", "description": "Intuitive and spiritual. She notices meaning other people miss.", "keywords": ["intuitive", "spiritual", "serene"], "look": {"colors": ["midnight", "silver", "smoke"], "silhouettes": "Long lines, draped layers, hooded or caped pieces", "textures": "Velvet, gauze, moonstone"}, "agency": 45, "communion": 50, "expression": 20},
+        {"id": "healer", "name": "The Healer", "description": "Restorative presence. She helps others mend through calm, care and know-how.", "keywords": ["restorative", "patient", "grounded"], "look": {"colors": ["eucalyptus", "stone", "white"], "silhouettes": "Easy columns, relaxed sets, flat sandals", "textures": "Organic cotton, linen, bamboo"}, "agency": 40, "communion": 70, "expression": 25},
+        {"id": "scholar", "name": "The Scholar", "description": "Mind first. She studies, questions and quietly becomes the expert.", "keywords": ["thoughtful", "precise", "curious"], "look": {"colors": ["navy", "camel", "burgundy"], "silhouettes": "Tailored blazers, turtlenecks, pleated trousers", "textures": "Wool, tweed, leather-bound accents"}, "agency": 65, "communion": 35, "expression": 25}
+      ]
+    },
+    {
+      "id": "leadership", "name": "Leadership", "archetype": "The Queen",
+      "color": "#d4af37",
+      "summary": "Energy that takes responsibility. She sets direction, protects her people and holds the standard.",
+      "patterns": [
+        {"id": "visionary", "name": "The Visionary", "description": "She sees what could be and gets others excited to build it.", "keywords": ["inspired", "ambitious", "forward"], "look": {"colors": ["royal blue", "white", "gold"], "silhouettes": "Clean modern tailoring, sculpted shapes", "textures": "Structured crepe, satin, polished metal"}, "agency": 90, "communion": 55, "expression": 70},
+        {"id": "guardian", "name": "The Guardian", "description": "Protective authority. She looks after the people and places in her care.", "keywords": ["steady", "protective", "dependable"], "look": {"colors": ["forest", "charcoal", "brass"], "silhouettes": "Long coats, belted trench, structured boots", "textures": "Heavy wool, leather, brass hardware"}, "agency": 80, "communion": 70, "expression": 40},
+        {"id": "strategist", "name": "The Strategist", "description": "Calm, sharp and ten moves ahead. She wins with clarity, not noise.", "keywords": ["decisive", "composed", "clear-sighted"], "look": {"colors": ["onyx", "ivory", "deep indigo"], "silhouettes": "Monochrome suiting, sleek sheath, minimal jewelry", "textures": "Gabardine, silk shirting, matte finish"}, "agency": 90, "communion": 35, "expression": 35}
+      ]
+    }
+  ],
+  "quiz": {
+    "_note": "Likert 1-5 (Strongly disagree .. Strongly agree). axis = which score it feeds; reverse = true flips the answer (6 - value). Style questions add a bonus to a category. Edit questions, axes and weights here; scoring logic is in quiz.js.",
+    "universalBand": 12,
+    "styleBonus": 10,
+    "questions": [
+      {"id": "q1", "text": "I like to be the one who makes the decision.", "axis": "agency"},
+      {"id": "q2", "text": "When I want something, I go after it without waiting for permission.", "axis": "agency"},
+      {"id": "q3", "text": "I'd rather follow a good plan than make one.", "axis": "agency", "reverse": true},
+      {"id": "q4", "text": "Being independent matters more to me than fitting in.", "axis": "agency"},
+      {"id": "q5", "text": "I feel most like myself when I'm taking care of someone.", "axis": "communion"},
+      {"id": "q6", "text": "I notice how other people are feeling before they say anything.", "axis": "communion"},
+      {"id": "q7", "text": "I recharge best with the people I love around me.", "axis": "communion"},
+      {"id": "q8", "text": "I'm happy to keep my own company for long stretches.", "axis": "communion", "reverse": true},
+      {"id": "q9", "text": "I enjoy being seen: performing, presenting or turning heads.", "axis": "expression"},
+      {"id": "q10", "text": "I process life by making something: art, music, outfits, words.", "axis": "expression"},
+      {"id": "q11", "text": "I'm more of a quiet observer than a center of attention.", "axis": "expression", "reverse": true}
+    ],
+    "styleQuestions": [
+      {"id": "s1", "text": "Pick the palette you reach for most.", "options": [
+        {"label": "Blush, cream and honey", "category": "relational"},
+        {"label": "Terracotta, olive and denim", "category": "autonomous"},
+        {"label": "Scarlet, cobalt and gold", "category": "expressive"},
+        {"label": "Midnight, silver and sage", "category": "inner-wisdom"},
+        {"label": "Indigo, ivory and onyx", "category": "leadership"}
+      ]},
+      {"id": "s2", "text": "Pick the outfit that feels most like you.", "options": [
+        {"label": "A soft wrap dress and a cozy knit", "category": "relational"},
+        {"label": "Utility jacket, boots and wide-leg pants", "category": "autonomous"},
+        {"label": "One dramatic statement piece", "category": "expressive"},
+        {"label": "Long draped layers and calm neutrals", "category": "inner-wisdom"},
+        {"label": "A sharp monochrome suit", "category": "leadership"}
+      ]}
+    ]
+  }
+}
